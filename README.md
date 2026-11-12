@@ -20,7 +20,7 @@ I am a Software Engineering and Management B.Sc. 3rd & final year student @ Univ
 
 ### 🌱 What I'm Learning
 - How to better swim!
-- Machine Learning & Calculus
+- ML/DL & Calculus
 - Data Structures and Algorithms
 - Swedish (B1->B2) & Occasionally Linguistics
 - (Always) how to make code less ugly and more optimized
