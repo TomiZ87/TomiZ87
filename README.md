@@ -11,7 +11,7 @@ I am a Software Engineering and Management B.Sc. 3rd & final year student @ Univ
 - CLI tool for productivity in Rust (ON HOLD)
 - Improving my speaking, teaching & presenting skills
 - [Videos](https://youtube.com/@tomizdev) about programming, devlogs, and my projects
-- Expanding my GitHub repositories & contributing to [Skip](https://skipgu.org/).
+- Expanding my GitHub repositories & contributing to [Skip](https://skipgu.org/)
 - Experimenting with various remote & locally running LLMs
 - HomeLab Setup (NAS & other useful services for every day use) (NEXT YEAR)
 - [Swimming data reader/statistics from Strava/Apple Health](https://github.com/TomiZ87/HealthOS) - CLI/TUI (ON HOLD)
@@ -20,8 +20,8 @@ I am a Software Engineering and Management B.Sc. 3rd & final year student @ Univ
 
 ### 🌱 What I'm Learning
 - How to better swim!
-- ML/DL & Calculus
 - Data Structures and Algorithms
+- Machine & Deep Learning & Calculus
 - Swedish (B1->B2) & Occasionally Linguistics
 - (Always) how to make code less ugly and more optimized
 - Embedded, Embodied, and Real-Time systems - Arduino, Raspberry PI & Wio Terminal...
