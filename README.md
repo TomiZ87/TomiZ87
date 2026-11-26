@@ -20,9 +20,9 @@ I am a Software Engineering and Management B.Sc. 3rd & final year student @ Univ
 
 ### 🌱 What I'm Learning
 - How to better swim!
-- Data Structures and Algorithms
+- Machine & Deep Learning
 - Swedish & Occasionally Linguistics
-- Machine & Deep Learning & Calculus
+- Data Structures and Algorithms & Calculus
 - (Always) how to make code less ugly and more optimized
 - Embedded, Embodied, and Real-Time systems - Arduino, Raspberry PI & Wio Terminal...
 - About Functional, Object-Oriented, Reactive, Procedural and other Programming paradigms and styles
