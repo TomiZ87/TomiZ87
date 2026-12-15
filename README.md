@@ -6,7 +6,7 @@ I am a Software Engineering and Management BSc 3rd & final year student @ Univer
 ## 💻 Linux, CLI & TUI enthusiast 🖥️
 
 ### 🔭 What I'm Working On
-- Personal Website (SOON)
+- Personal Website
 - Game Development & Devlog videos
 - CLI tool for productivity in Rust (ON HOLD)
 - Improving my speaking, teaching & presenting skills
