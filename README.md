@@ -19,6 +19,7 @@ I am a Software Engineering and Management BSc 3rd & final year student @ Univer
 - [ZGP-P](https://github.com/TomiZ87/ZGP-P) - Zajic's Ground Probe Programme - An Embedded system development project (ZGP-3 SOON)
 
 ### 🌱 What I'm Learning
+- 3D Printing
 - How to better swim!
 - Machine & Deep Learning
 - Data Structures and Algorithms & Calculus
