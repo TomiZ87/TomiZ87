@@ -24,7 +24,7 @@ I am a Software Engineering and Management BSc 3rd & final year student @ Univer
 - Machine & Deep Learning
 - Data Structures and Algorithms & Calculus
 - (Always) how to make code less ugly and more optimized
-- Embedded, Embodied, and Real-Time systems - Arduino, Raspberry PI & Wio Terminal...
+- Embedded, Embodied, Intelligent, and Real-Time systems - Arduino, Raspberry PI & Wio Terminal...
 - About Functional, Object-Oriented, Reactive, Procedural and other Programming paradigms and styles
 
 ### 🧰 Tech & Tools I Use / have used
